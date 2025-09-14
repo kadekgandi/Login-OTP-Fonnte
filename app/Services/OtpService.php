@@ -58,7 +58,7 @@ class OtpService
         $code = (string) random_int(100000, 999999);
         $hash = hash('sha256', $code);
 
-        // ⬇️ Default TTL 30 menit (bisa diubah lewat .env OTP_EXP_MINUTES)
+        // Default TTL 30 menit (bisa diubah lewat .env OTP_EXP_MINUTES)
         $expMinutes = (int) env('OTP_EXP_MINUTES', 30);
 
         $otp = OtpCode::create([

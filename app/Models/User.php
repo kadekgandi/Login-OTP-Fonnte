@@ -13,6 +13,7 @@ class User extends Authenticatable
     protected $fillable = [
         'phone',
         'name',
+        'full_name',
         'phone_verified_at',
     ];
 
